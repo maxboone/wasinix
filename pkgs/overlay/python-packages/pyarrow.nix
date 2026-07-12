@@ -28,7 +28,7 @@ in
         NIX_LDFLAGS = "--rpath=$ORIGIN";
         PYARROW_WITH_DATASET = 0;
         PYARROW_WITH_HDFS = 0;
-        PYARROW_WITH_PARQUET = 0;
+        PYARROW_WITH_PARQUET = 1;
         PYARROW_WITH_PARQUET_ENCRYPTION = 0;
         PYARROW_CMAKE_OPTIONS = toString [
           "-DCMAKE_SYSTEM_NAME=Wasi"
